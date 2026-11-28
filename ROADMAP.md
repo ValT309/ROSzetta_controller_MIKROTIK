@@ -51,7 +51,7 @@
 
 ## 4. Object Constructor
 
-Целевая платформа: MikroTik RouterOS 7 (в частности hAP ax² и RB5009).
+Целевая платформа: устройства MikroTik под управлением RouterOS 7, без привязки к конкретным моделям.
 
 - Настраиваемые VLAN и Bridge; ручной ввод IP-адресов, подсетей и назначение физических портов.
 - DHCP, WAN (PPPoE, Static IP, DHCP), Firewall/NAT, interface lists и address lists.
